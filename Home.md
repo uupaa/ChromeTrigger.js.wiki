@@ -1,3 +1,5 @@
+# We will say Goodbye Android Browser!
+
 ChromeTrigger.js は、Android Browser で開いているページを Chrome Browser で開き直す機能を提供します。
 
 ![](http://gyazo.com/488a27d994207bd1fb2ea956fa4bd371.png)
@@ -48,7 +50,7 @@ Android Browser の存在を気にせずコンテンツを開発できるなら�
 
 
 
-## We will say Goodbye Android Browser!
+## I am waiting for your encouragement!
 
 見事コストカットに成功し、以前より開発が楽しく、帰宅時間も早くなった皆様からのプレゼントをお待ちしております。
 
