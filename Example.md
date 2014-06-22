@@ -1,5 +1,11 @@
 ChromeTrigger.js は、本来 [Spec.js][], [Device.js][], [Browser.js][] を組み合わせて利用しますが、できるだけ多くの人に使ってもらえるように、ライブラリ単体利用も可能なように設計しています。
 
+ChromeTrigger.js を利用するには、  
+ダイアログを構成する HTML + CSS を `<script type="text/template" id="js-intent-dialog-template">...</script>` の形でページの HTML に埋め込んでください。  
+続いて、64 x 64 の透過pngアイコンファイル(chrome.png, browser.png)を用意し、画像のパスを `param = { icons: ["./chrome.png", "./browser.png"] }` のように指定します。
+
+## 使用例
+
 ```html
 <html><head><title>test</title>
 <meta name="viewport" content="width=device-width, user-scalable=no, minimal-ui">
