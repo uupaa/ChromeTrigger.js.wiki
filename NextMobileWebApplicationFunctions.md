@@ -1,4 +1,3 @@
-
 ChromeTrigger.js 導入を前提とした、新規開発案件から利用可能になる API の一覧です。
 
 
@@ -57,7 +56,7 @@ ChromeTrigger.js 導入を前提とした、新規開発案件から利用可能
 | `<input type="color">`      |      | ○     |       |       |       |         | ○  |
 | performance.now()           | △   | ○     |       | ○    |       |         | ○  |
 | background-blend-mode       | △   | ○     |       | ○    |       |         |     |
-| Web   tifications           | △   | ○     |       | ○    |       |         | △  |
+| Web Notifications           | △   | ○     |       | ○    |       |         | △  |
 | Shared Web Workers          | △   | ○     |       | ○    |       |         |     |
 
 
