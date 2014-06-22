@@ -164,7 +164,7 @@ if (goodbye) {
     var param = { url: "http://caniuse.com/#compare=ios_saf+7.0-7.1,ios_saf+8,android+4.2-4.3,android+4.4,and_chr+0" };
 
     if (debug) {
-        ChromeTrigger.resetAlwaySetting();
+        ChromeTrigger.resetAlwaysSetting();
     }
     ChromeTrigger.open(param, function(always) {
         alert("Selected Android browser.", always ? "always" : "once");
