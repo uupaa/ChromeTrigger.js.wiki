@@ -38,16 +38,11 @@ ChromeTrigger.js を採用することで、Android Browser への対応は不�
 
 開発段階では、
 
-- 最新の機能を存分に使えるようになります
+- [最新の機能](./NextMobileWebApplicationFunctions)を存分に使えるようになります
 - Mobile Safari と Chrome にだけ集中できるため、フロントエンドの開発時間が最大で 30% ほど削減が可能でしょう
 
 運用段階では、
 - 運用段階で報告される不具合の多くは、Android Browser で発生しています。不具合対策に必要なコストは最大で 40% ほどカットが可能でしょう
-
-## Android Browser が退場した未来
-
-Android Browser の存在を気にせずコンテンツを開発できる状態では、[これらの最新の機能が利用可能に](./NextMobileWebApplicationFunctions)なります。
-
 
 
 ## We are waiting for your encouragement!
