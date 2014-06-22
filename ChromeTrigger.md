@@ -98,12 +98,12 @@ function ChromeTrigger_open(param,      // @arg Object = null - { url, lang, del
 }
 ```
 
-## ChromeTrigger.resetAlwaySetting
+## ChromeTrigger.resetAlwaysSetting
 
-ChromeTrigger.resetAlwaySetting():void は、Always 設定をクリアします。
+ChromeTrigger.resetAlwaysSetting():void は、Always 設定をクリアします。
 
 ```js
-function ChromeTrigger_resetAlwaySetting() {
+function ChromeTrigger_resetAlwaysSetting() {
     delete global["localStorage"][LOCAL_STORAGE_KEY];
 }
 ```
