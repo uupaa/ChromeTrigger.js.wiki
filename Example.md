@@ -175,7 +175,7 @@ if (goodbye) {
         ChromeTrigger.resetAlwaysSetting();
     }
     ChromeTrigger.open(param, function(always) {
-        alert("Selected Android browser.", always ? "always" : "once");
+        alert("Selected Android browser. " + (always ? "always" : "once"));
     });
 }
 </script>
