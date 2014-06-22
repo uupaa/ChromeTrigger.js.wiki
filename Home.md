@@ -15,6 +15,7 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
         - Google Play 上で `有効にする` → `開く` を選択すると URL を Chrome で開きます。
 3. Chrome で `常時(Always)` を選択した場合は、次回からダイアログを表示せず、自動的に Chrome にリダイレクトします。
     - `Always` の設定は [クリア](https://github.com/uupaa/ChromeTrigger.js/wiki/ChromeTrigger#chrometriggerresetsettings) できます。
+4. Android Browser を選択した場合は、ダイアログを閉じます(特になにもしません)。
 
 ![](http://gyazo.com/594e758ac8b3f2315da1b9c75d4a7891.png)
 
@@ -51,7 +52,7 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 
 ## We are waiting for your encouragement!
 
-見事コストカットに成功し、開発が楽しくなり、帰宅時間も早くなった皆様からの奨励をお待ちしております!!
+開発が楽に、帰宅が早くなり、コスト削減に成功した皆様からの奨励をお待ちしております!!
 
 [uupaa の欲しいものリスト](http://www.amazon.co.jp/registry/wishlist/1VCRY3G5E5Q1D)
 
