@@ -1,0 +1,65 @@
+
+ChromeTrigger.js 導入を前提とした、新規開発案件から利用可能になる API の一覧です。
+
+
+| Function                    | 新規 | Chrome | iOS 7 | iOS 8 | 2.3.x | 4.0-4.3 | 4.4 |
+|-----------------------------|------|--------|-------|-------|-------|---------|-----|
+| XHR Lv2                     | ○   | ○     | ○    | ○    |       | ○      | ○  |
+| ES5 Strict Mode             | ○   | ○     | ○    | ○    |       | ○      | ○  |
+| TypedArray                  | ○   | ○     | ○    | ○    |       | ○      | ○  |
+| CSS3 3D Transforms          | ○   | ○     | ○    | ○    |       | ○      | ○  |
+| SVG in HTML img element     | ○   | ○     | ○    | ○    |       | ○      | ○  |
+| Inline SVG in HTML5         | ○   | ○     | ○    | ○    |       | ○      | ○  |
+| SVG fonts                   | ○   | ○     | ○    | ○    |       | ○      | ○  |
+| SVG in CSS backgrounds      | ○   | ○     | ○    | ○    |       | ○      | ○  |
+| `<script defer>`            | ○   | ○     | ○    | ○    |       | ○      | ○  |
+| `<script async>`            | ○   | ○     | ○    | ○    |       | ○      | ○  |
+| matchMedia                  | ○   | ○     | ○    | ○    |       | ○      | ○  |
+| FileReader API              | ○   | ○     | ○    | ○    |       | ○      | ○  |
+| CSS Repeating Gradients     | ○   | ○     | ○    | ○    |       | ○      | ○  |
+| `<div contenteditable>`     | ○   | ○     | ○    | ○    |       | ○      | ○  |
+| DOMTokenList                | ○   | ○     | ○    | ○    |       | ○      | ○  |
+| Blob URLs                   | ○   | ○     | ○    | ○    |       | ○      | ○  |
+| CSS position:fixed          | ○   | ○     | △    | △    | △    | ○      | ○  |
+| File API                    | ○   | ○     | ○    | ○    |       | △      | ○  |
+| Blob constructor            | ○   | ○     | ○    | ○    |       | △      | △  |
+| WebFont                     | ○   | ○     | ○    | ○    |       |         | ○  |
+| WebWorkers                  | ○   | ○     | ○    | ○    |       |         | ○  |
+| WebSockes                   | ○   | ○     | ○    | ○    |       |         | ○  |
+| SVG Filters                 | ○   | ○     | ○    | ○    |       |         | ○  |
+| requestAnimationFrame       | ○   | ○     | ○    | ○    |       |         | ○  |
+| Page Visibility             | ○   | ○     | ○    | ○    |       |         | ○  |
+| Mutation Observer           | ○   | ○     | ○    | ○    |       |         | ○  |
+| Server-sent DOM events      | ○   | ○     | ○    | ○    |       |         | ○  |
+| Content-Security-Policy     | ○   | ○     | ○    | ○    |       |         | ○  |
+| Channel messaging           | ○   | ○     | ○    | ○    |       |         | ○  |
+| Canvas blend modes          | ○   | ○     | ○    | ○    |       |         | ○  |
+| CSS calc()                  | ○   | ○     | ○    | ○    |       |         | ○  |
+| `<input type="date">`       | ○   | ○     | ○    | ○    |       |         | ○  |
+| `<input type="time">`       | ○   | ○     | ○    | ○    |       |         | ○  |
+| `<input type="number">`     | ○   | ○     | △    | △    |       | △      | ○  |
+| CSS vw, vh, vmin, vmax      | ○   | ○     | ○    | ○    |       |         | ○  |
+| `<progeess>`                | ○   | ○     | △    | △    |       |         | ○  |
+| `<meter>`                   | ○   | ○     | △    | △    |       |         | ○  |
+| WebP                        |      | ○     |       |       |       | ○      | ○  |
+| `<template>`                | ○   | ○     |       | ○    |       |         | ○  |
+| Ruby annotation             | ○   | △     | △    | △    |       | △      | △  |
+| window.performance          |      | ○     |       |       |       | ○      | ○  |
+| performance.timing          |      | ○     |       |       |       | ○      | ○  |
+| IndexedDB                   | ○   | ○     |       | ○    |       |         | ○  |
+| DeviceOrientation events    | △   | △     | △    | △    |       | △      | △  |
+| WebAudio API                | △   | ○     | ○    | ○    |       |         |     |
+| WebGL                       | △   | ○     |       | ○    |       |         |     |
+| Vibration API               | △   | ○     |       |       |       |         | ○  |
+| `<img srcset>`              | △   | ○     |       | ○    |       |         |     |
+| Shadow DOM                  |      | ○     |       |       |       |         | ○  |
+| Promises                    | △   | ○     |       | ○    |       |         |     |
+| `<input type="color">`      |      | ○     |       |       |       |         | ○  |
+| performance.now()           | △   | ○     |       | ○    |       |         | ○  |
+| CSS background-blend-mode   | △   | ○     |       | ○    |       |         |     |
+| Web   tifications           | △   | ○     |       | ○    |       |         | △  |
+| Shared Web Workers          | △   | ○     |       | ○    |       |         |     |
+
+
+Android 4.4 の Android Browser は、Android 4.3 までと構造が異なり、Chrome WebView をベースとした WebView App になります。
+
