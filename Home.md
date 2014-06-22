@@ -9,13 +9,13 @@ ChromeTrigger.js は、Android Browser で開いているページを Chrome Bro
 ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込んで使用する JavaScript ライブラリです。  
 
 1. ChromeTrigger.js を組み込んだページを Android Browser で開くと、Android OS の Intent 画面によく似たダイアログを表示します。
-2. Chrome を選択し、常時(Always) または 1回のみ(Once) を選択すると、Chrome で指定された URL を開きます。
+2. Chrome を選択し、`常時(Always)` または `1回のみ(Once)` を選択すると、Chrome で指定された URL を開きます。
     - Chrome がインストールされている環境なら Chrome で開きます。
     - Chrome がインストールされていない環境なら Google Play の Chrome ダウンロード画面を表示します。
     - Chrome が無効化されている環境なら Google Play の Chrome 有効化ボタン付きの画面を表示します。
         - Google Play 上で `有効にする` → `開く` と、有効化された Chrome で URL を開くことができます。
-3. Chrome で 常時(Always) を選択した場合は、次回からダイアログを表示せず、自動的に Chrome にリダイレクトします
-    - Always の設定をクリアするには、 [ChromeTrigger.resetSettings](https://github.com/uupaa/ChromeTrigger.js/wiki/ChromeTrigger#chrometriggerresetsettings) を使用します。
+3. Chrome で `常時(Always)` を選択した場合は、次回からダイアログを表示せず、自動的に Chrome にリダイレクトします。
+    - `Always` の設定は [クリア](https://github.com/uupaa/ChromeTrigger.js/wiki/ChromeTrigger#chrometriggerresetsettings) できます。
 
 ## これまでは
 
@@ -46,7 +46,7 @@ ChromeTrigger.js を採用することで、Android Browser への対応は不�
 
 ## Android Browser が退場した未来
 
-Android Browser の存在を気にせずコンテンツを開発できるならば、以下の機能が利用可能になります。
+Android Browser の存在を気にせずコンテンツを開発できる状態では、[これらの最新の機能が利用可能に](./NextMobileWebApplicationFunctions)なります。
 
 
 
