@@ -1,4 +1,4 @@
-# We will say Goodbye Android Browser!
+## We will say Goodbye Android Browser!
 
 ChromeTrigger.js は、Android Browser で開いているページを Chrome Browser で開き直す機能を提供します。
 
@@ -52,7 +52,7 @@ Android Browser の存在を気にせずコンテンツを開発できるなら�
 
 ## I am waiting for your encouragement!
 
-見事コストカットに成功し、以前より開発が楽しく、帰宅時間も早くなった皆様からのプレゼントをお待ちしております。
+見事コストカットに成功し、以前より開発が楽しく、帰宅時間も早くなった皆様からの奨励をお待ちしております。
 
 [uupaa の欲しいものリスト](http://www.amazon.co.jp/registry/wishlist/1VCRY3G5E5Q1D)
 
