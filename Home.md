@@ -48,7 +48,7 @@ Android Browser の存在を気にせずコンテンツを開発できるなら�
 
 
 
-## Amazon Wishlist
+## We will say Goodbye Android Browser!
 
 見事コストカットに成功し、以前より開発が楽しく、帰宅時間も早くなった皆様からのプレゼントをお待ちしております。
 
