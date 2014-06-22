@@ -1,4 +1,6 @@
-ChromeTrigger.js 導入を前提とした、新規開発案件から利用可能になる API の一覧です。
+ChromeTrigger.js を導入した場合に、Android 4.3 以下の Android Browser は無視できます。
+
+その条件下で利用可能となる API の一覧です。
 
 
 | Function                    | 新規 | Chrome | iOS7  | iOS8  | 2.3   | 4.0-4.3 | 4.4 |
