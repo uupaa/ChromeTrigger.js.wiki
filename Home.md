@@ -1,35 +1,46 @@
-ChromeTrigger.js は、Android Browser を過去のものにする小さなライブラリです。
-
-Android Browser で開いているページを Chrome で自動的に開き直す機能を提供します。
+ChromeTrigger.js は、Android Browser で開いているページを Chrome Browser で開き直す機能を提供します。
 
 ![](http://gyazo.com/488a27d994207bd1fb2ea956fa4bd371.png)
 
-## Feature
+## Overview
 
+ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込んで使用する JavaScript ライブラリです。  
 
-- ChromeTrigger.js は Web Intent 機能を独自に実装したものです。Android Browser で開いているページを Chrome で開き直します
-- 自然に振る舞います。Android OS の一部のようなルックスを持ちます
-- Chrome がインストールされていない/無効化されている環境では、Google Play の Chrome ダウンロード/有効化 ページを開きます
-- ユーザが Chrome で常時開く(Always) を選択した場合は、次回からアイコン選択画面を表示せず、自動的に Chrome にリダイレクトを行います
+1. ChromeTrigger.js を組み込んだページを Android Browser で開くと、Android OS の Intent 画面によく似たダイアログを表示します。
+2. Chrome を選択し、常時(Always) または 1回のみ(Once) を選択すると、Chrome で指定された URL を開きます。
+    - Chrome がインストールされている環境なら Chrome で開きます。
+    - Chrome がインストールされていない環境なら Google Play の Chrome ダウンロード画面を表示します。
+    - Chrome が無効化されている環境なら Google Play の Chrome 有効化ボタン付きの画面を表示します。
+        - Google Play 上で `有効にする` → `開く` と、有効化された Chrome で URL を開くことができます。
+3. Chrome で 常時(Always) を選択した場合は、次回からダイアログを表示せず、自動的に Chrome にリダイレクトします
+    - Always の設定をクリアするには、 [ChromeTrigger.resetSettings](https://github.com/uupaa/ChromeTrigger.js/wiki/ChromeTrigger#chrometriggerresetsettings) を使用します。
 
 ## これまでは
 
-コンテンツの作成段階においては、  
-「この機能は Android Browser では使えないから…」「Android Browser だとこういった問題があるから」といった悩みの種を産んでいました。  
+一度デバイスが発売されたら、ほぼ更新されることのない Android Browser の存在は、コンテンツの作成段階において、 
+「この機能は Android Browser だと未実装だから…」「特定機種の Android Browser だと不具合がでるから」といった悩みを産んでいました。  
   
-運用段階においても、
-「新しい機種がでるたびに描画が崩れるなど、新しい Android が出るたびに開発者は怯えなければならない」「運用コストの高止まりの理由の大部分は Android Browser のせい」といった非常にコストフルな存在でした。
+コンテンツの運用段階においても、
+「新しいデバイス(特に新しい SoC や GPU)がでるたびに、CSS や Canvas の描画が崩れる」「新しい Android が出るたびに端末を購入し、社内で QA を走らせ、問題が無いことを確認する」といった、怯えるような後ろ向きの運用体制が必要でした。
 
-誤解を恐れずにいうと、「Android Browser は、IE 6 のような存在」でした。
+本来は新規開発に投入すべき開発リソースが、Android Browser の非互換性の解決に浪費されており、
+開発/運用コストが一定ラインから下がらない理由の多くが Android Browser の存在にあったといっても過言ではありません。
+
+誤解を恐れずにいうと、Android Browser は、IE 6 のソレであり、非常にコストフルな存在でした。
+
 
 ## これからは
 
-今後は、もう Android Browser の事は綺麗さっぱり忘れてください!  
-これからは MobileSafari と Chrome 対応だけに集中できます!
+ChromeTrigger.js を採用することで、Android Browser への対応は不要になります。  
+今後は Mobile Safari と Chrome 対応に開発/運用リソースを集中できます。
 
-ChromeTrigger.js を採用し、Andriod Browser を過去のものにしてください。
+開発段階では、
 
-そして、開発速度を2倍に、運用コストを30〜40%カットし、Mobile Web Application でも、もっと伸び伸びと最新の機能を使ってください。
+- 最新の機能を存分に使えるようになります
+- Mobile Safari と Chrome にだけ集中できるため、フロントエンドの開発時間が最大で 30% ほど削減が可能でしょう
+
+運用段階では、
+- 運用段階で報告される不具合の多くは、Android Browser で発生しています。不具合対策に必要なコストは最大で 40% ほどカットが可能でしょう
 
 ## Android Browser が退場した未来
 
@@ -39,6 +50,6 @@ Android Browser の存在を気にせずコンテンツを開発できるなら�
 
 ## Amazon Wishlist
 
-コストカットに成功したみなさまから、
-[アマゾンの欲しいものリスト](http://www.amazon.co.jp/registry/wishlist/1VCRY3G5E5Q1D) 経由で、温かい励ましのお言葉をお待ちしております。
+見事コストカットに成功した皆様から、
+[アマゾンの欲しいものリスト](http://www.amazon.co.jp/registry/wishlist/1VCRY3G5E5Q1D) 経由で、温かい励ましのお言葉と感想をお待ちしております。
 
