@@ -33,7 +33,7 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 
 ## これからは
 
-ChromeTrigger.js を採用することで、Android Browser への対応は不要になります。  
+新規開発案件で ChromeTrigger.js を採用し、同時に Android 2.3 への対応を停止することで、Android Browser への対応はほぼ不要になります。  
 今後は Mobile Safari と Chrome 対応に開発/運用リソースを集中できます。
 
 開発段階では、
