@@ -50,6 +50,7 @@ Android Browser の存在を気にせずコンテンツを開発できるなら�
 
 ## Amazon Wishlist
 
-見事コストカットに成功した皆様から、
-[アマゾンの欲しいものリスト](http://www.amazon.co.jp/registry/wishlist/1VCRY3G5E5Q1D) 経由で、温かい励ましのお言葉と感想をお待ちしております。
+見事コストカットに成功し、以前より開発が楽しく、帰宅時間も早くなった皆様からのプレゼントをお待ちしております。
+
+[uupaa の欲しいものリスト](http://www.amazon.co.jp/registry/wishlist/1VCRY3G5E5Q1D)
 
