@@ -38,7 +38,7 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 
 開発段階では、
 
-- [最新の機能](./NextMobileWebApplicationFunctions)を存分に使えるようになります
+- [最新の機能](./Next-MobileWebApp-Functions)を存分に使えるようになります
 - Mobile Safari と Chrome にだけ集中できるため、フロントエンドの開発時間が最大で 30% ほど削減が可能でしょう
 - Polyfill ライブラリを多用せずに済みます
     - 周りくどいラッパーライブラリを使わずに、ブラウザが提供する API をそのまま利用できるようになります
