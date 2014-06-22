@@ -44,10 +44,11 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 運用段階では、
 - 運用段階で報告される不具合の多くは、Android Browser で発生しています。不具合対策に必要なコストは最大で 40% ほどカットが可能でしょう
 
+無駄な開発リソースをカットし、本来の開発に集中できる体制を整えましょう!
 
 ## We are waiting for your encouragement!
 
-見事コストカットに成功し、以前より開発が楽しく、帰宅時間も早くなった皆様からの奨励をお待ちしております。
+見事コストカットに成功し、開発が楽しくなり、帰宅時間も早くなった皆様からの奨励をお待ちしております!!
 
 [uupaa の欲しいものリスト](http://www.amazon.co.jp/registry/wishlist/1VCRY3G5E5Q1D)
 
