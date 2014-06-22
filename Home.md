@@ -50,7 +50,7 @@ Android Browser の存在を気にせずコンテンツを開発できるなら�
 
 
 
-## I am waiting for your encouragement!
+## We are waiting for your encouragement!
 
 見事コストカットに成功し、以前より開発が楽しく、帰宅時間も早くなった皆様からの奨励をお待ちしております。
 
