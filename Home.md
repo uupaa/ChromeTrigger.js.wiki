@@ -1,6 +1,16 @@
 ChromeTrigger.js は、Android Browser を過去のものにする小さなライブラリです。
 
-ChromeTrigger.js は、ユーザが Android Browser 上で Mobile Web Application や WebGame を起動しようとしたときに作動し、ページの URL を Chrome で自動的に開き直す機能を提供します。
+Android Browser で開いているページを Chrome で自動的に開き直す機能を提供します。
+
+![](http://gyazo.com/488a27d994207bd1fb2ea956fa4bd371.png)
+
+## Feature
+
+
+- ChromeTrigger.js は Web Intent 機能を独自に実装したものです。Android Browser で開いているページを Chrome で開き直します
+- 自然に振る舞います。Android OS の一部のようなルックスを持ちます
+- Chrome がインストールされていない/無効化されている環境では、Google Play の Chrome ダウンロード/有効化 ページを開きます
+- ユーザが Chrome で常時開く(Always) を選択した場合は、次回からアイコン選択画面を表示せず、自動的に Chrome にリダイレクトを行います
 
 ## これまでは
 
@@ -24,3 +34,11 @@ ChromeTrigger.js を採用し、Andriod Browser を過去のものにしてく�
 ## Android Browser が退場した未来
 
 Android Browser の存在を気にせずコンテンツを開発できるならば、以下の機能が利用可能になります。
+
+
+
+## Amazon Wishlist
+
+コストカットに成功したみなさまから、
+[アマゾンの欲しいものリスト](http://www.amazon.co.jp/registry/wishlist/1VCRY3G5E5Q1D) 経由で、温かい励ましのお言葉をお待ちしております。
+
