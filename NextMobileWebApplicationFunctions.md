@@ -2,13 +2,13 @@
 ChromeTrigger.js 導入を前提とした、新規開発案件から利用可能になる API の一覧です。
 
 
-| Function                    | 新規 | Chrome | iOS 7 | iOS 8 | 2.3.x | 4.0-4.3 | 4.4 |
+| Function                    | 新規 | Chrome | iOS7  | iOS8  | 2.3   | 4.0-4.3 | 4.4 |
 |-----------------------------|------|--------|-------|-------|-------|---------|-----|
 | XHR Lv2                     | ○   | ○     | ○    | ○    |       | ○      | ○  |
 | ES5 Strict Mode             | ○   | ○     | ○    | ○    |       | ○      | ○  |
 | TypedArray                  | ○   | ○     | ○    | ○    |       | ○      | ○  |
 | CSS3 3D Transforms          | ○   | ○     | ○    | ○    |       | ○      | ○  |
-| SVG in HTML img element     | ○   | ○     | ○    | ○    |       | ○      | ○  |
+| SVG in `<img>`              | ○   | ○     | ○    | ○    |       | ○      | ○  |
 | Inline SVG in HTML5         | ○   | ○     | ○    | ○    |       | ○      | ○  |
 | SVG fonts                   | ○   | ○     | ○    | ○    |       | ○      | ○  |
 | SVG in CSS backgrounds      | ○   | ○     | ○    | ○    |       | ○      | ○  |
@@ -38,7 +38,7 @@ ChromeTrigger.js 導入を前提とした、新規開発案件から利用可能
 | `<input type="date">`       | ○   | ○     | ○    | ○    |       |         | ○  |
 | `<input type="time">`       | ○   | ○     | ○    | ○    |       |         | ○  |
 | `<input type="number">`     | ○   | ○     | △    | △    |       | △      | ○  |
-| CSS vw, vh, vmin, vmax      | ○   | ○     | ○    | ○    |       |         | ○  |
+| CSS vw vh vmin vmax         | ○   | ○     | ○    | ○    |       |         | ○  |
 | `<progeess>`                | ○   | ○     | △    | △    |       |         | ○  |
 | `<meter>`                   | ○   | ○     | △    | △    |       |         | ○  |
 | WebP                        |      | ○     |       |       |       | ○      | ○  |
@@ -47,7 +47,7 @@ ChromeTrigger.js 導入を前提とした、新規開発案件から利用可能
 | window.performance          |      | ○     |       |       |       | ○      | ○  |
 | performance.timing          |      | ○     |       |       |       | ○      | ○  |
 | IndexedDB                   | ○   | ○     |       | ○    |       |         | ○  |
-| DeviceOrientation events    | △   | △     | △    | △    |       | △      | △  |
+| DeviceOrientation           | △   | △     | △    | △    |       | △      | △  |
 | WebAudio API                | △   | ○     | ○    | ○    |       |         |     |
 | WebGL                       | △   | ○     |       | ○    |       |         |     |
 | Vibration API               | △   | ○     |       |       |       |         | ○  |
@@ -56,7 +56,7 @@ ChromeTrigger.js 導入を前提とした、新規開発案件から利用可能
 | Promises                    | △   | ○     |       | ○    |       |         |     |
 | `<input type="color">`      |      | ○     |       |       |       |         | ○  |
 | performance.now()           | △   | ○     |       | ○    |       |         | ○  |
-| CSS background-blend-mode   | △   | ○     |       | ○    |       |         |     |
+| background-blend-mode       | △   | ○     |       | ○    |       |         |     |
 | Web   tifications           | △   | ○     |       | ○    |       |         | △  |
 | Shared Web Workers          | △   | ○     |       | ○    |       |         |     |
 
