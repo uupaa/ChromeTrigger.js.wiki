@@ -20,7 +20,7 @@ param.redirect = true を指定することで、アイコン選択ダイアロ�
 | param.redirect = false | アイコン選択ダイアログを表示せず、直接 Chrome にリダイレクトします |
 
 ```js
-function ChromeTrigger_open(param,      // @arg Object - { url, lang, delay, icons, redirect }
+function ChromeTrigger_open(param,      // @arg Object = null - { url, lang, delay, icons, redirect }
                             callback) { // @arg Function = null - browser selected callback(always:Boolean):void
                                         // @param.url URLString = location.href - intent url.
                                         // @param.lang String = navigator.language - content language. "en", "ja"
@@ -28,7 +28,7 @@ function ChromeTrigger_open(param,      // @arg Object - { url, lang, delay, ico
                                         // @param.icons URLStringArray = ["./chrome.png", "./browser.png"] - 64 x 64 png icon url.
                                         // @param.redirect Boolean = false - open redirect dialog
 //{@dev
-    $valid($type(param,    "Object"),        ChromeTrigger_open, "param");
+    $valid($type(param,    "Object|omit"),   ChromeTrigger_open, "param");
     $valid($type(callback, "Function|omit"), ChromeTrigger_open, "callback");
     $valid($keys(param,    "url|lang|delay|icons|redirect"), ChromeTrigger_open, "param");
 //}@dev
