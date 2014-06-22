@@ -1,13 +1,15 @@
-
 ## ChromeTrigger.open
 
-ChromeTrigger.open(param:Object, callback:Function):void は、Chrome と Android Browser を選択する Intent Dialog を表示します。  
+ChromeTrigger.open(param:Object, callback:Function):void は、Chrome と Android Browser を選択する Intent Dialog を表示します。
+
 ユーザが Chrome のアイコンを選択し、Always または Once をクリックすると param.url で指定された URL を Chrome で開きます。  
 Chrome を選択し Always でクリックした場合は、次回からアイコン選択画面をスキップして、直接リダイレクト画面を表示します。
 
 param.redirect = true を指定することで、アイコン選択ダイアログを表示せず、問答無用で Chrome にリダイレクトすることも可能です。
 
 ユーザが Android Browser アイコンを選択し、 Always または Once をクリックした場合は、ダイアログを閉じ callback(always:Boolean) をコールバックします。Always ボタンをクリックした場合は always が true になります。
+
+[使用例](./Example) を参照してください。
 
 | param  |    |
 |--------|----|
