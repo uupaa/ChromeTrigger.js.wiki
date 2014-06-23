@@ -16,6 +16,7 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 3. Chrome で `常時(Always)` を選択した場合は、次回からダイアログを表示せず、自動的に Chrome にリダイレクトします。
     - `Always` の設定は [クリア](https://github.com/uupaa/ChromeTrigger.js/wiki/ChromeTrigger#chrometriggerresetsettings) できます。
 4. Android Browser を選択した場合は、ダイアログを閉じます(特になにもしません)。
+5. 画面遷移の途中で ブラウザバック(Backボタンの押下)が行われても問題ありません。適切に動作します。
 
 ![](http://gyazo.com/594e758ac8b3f2315da1b9c75d4a7891.png)
 
