@@ -1,4 +1,4 @@
-ChromeTrigger.js は、ブラウザスペックを検出するライブラリ( [Spec.js][], [Device.js][], [Browser.js][] )と組み合わせて利用しますが、できるだけ多くの人に使ってもらえるように、ライブラリ単体でも利用可能なようになっています。
+ChromeTrigger.js は、ブラウザスペックを検出するライブラリ( [Spec.js][], [Device.js][], [Browser.js][] )と組み合わせて利用しますが、ライブラリ単体でも利用できます。
 
 ChromeTrigger.js を利用するには、
 
