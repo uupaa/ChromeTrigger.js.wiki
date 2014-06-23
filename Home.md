@@ -37,7 +37,7 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 
 新規開発案件では
 
-- ChromeTrigger.js を採用する
+- ChromeTrigger.js の方法を取り入れる
 - Android Browser 対応は止める
 - Android 2.3 以下は切り捨てる
 
