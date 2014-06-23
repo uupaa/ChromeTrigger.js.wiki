@@ -35,8 +35,14 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 
 ## これからは
 
-新規開発案件で ChromeTrigger.js を採用し、同時に Android 2.3 への対応を停止することで、Android Browser への対応はほぼ不要になります。  
-今後は Mobile Safari と Chrome 対応に開発/運用リソースを集中できます。
+新規開発案件では
+
+- ChromeTrigger.js を採用する
+- Android Browser 対応は止める
+- Android 2.3 以下は切り捨てる
+
+ことで開発/運用リソースを最大化できます。
+
 
 開発段階では、
 
@@ -48,7 +54,7 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 運用段階では、
 - 運用段階で報告される不具合の多くは、Android Browser で発生しています。不具合対策に必要なコストと時間は最大で 50% ほど削減できるでしょう
 
-無駄な開発リソースをカットし、本来の開発に集中できる体制を整えましょう!
+無駄な開発リソースをカットし、コアな部分に集中できる体制を整えましょう!
 
 ## We are waiting for your encouragement!
 
