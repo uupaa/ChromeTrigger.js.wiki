@@ -19,6 +19,14 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 
 ![](http://gyazo.com/594e758ac8b3f2315da1b9c75d4a7891.png)
 
+## DEMO
+
+実際の動きは、デモを参照してください
+
+- [DEMO](http://uupaa.github.io/Examples/demo/ChromeTrigger.js/test/index.html)
+- [DEMO (デバッグ用)](http://uupaa.github.io/Examples/demo/ChromeTrigger.js/test/debug.html)
+    - こちらのデモは always の設定を保存しません
+
 ## これまでは
 
 一度デバイスが発売されたら、ほぼ更新されることのない Android Browser の存在は、コンテンツの作成段階において、 
