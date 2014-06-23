@@ -1,7 +1,6 @@
-ChromeTrigger.js を導入した場合に、Android 4.3 以下の Android Browser は無視できます。
+以下は、Mobile Safari (iOS 8) と Chrome for Android で利用可能な新機能をまとめたものです。
 
-その条件下で利用可能となる API の一覧です。
-
+[can i use 機能比較表](http://caniuse.com/#compare=ios_saf+7.0-7.1,ios_saf+8,android+4.2-4.3,android+4.4,and_chr+0)
 
 | Function                    | 新規 | Chrome | iOS7  | iOS8  | 2.3   | 4.0-4.3 | 4.4 |
 |-----------------------------|------|--------|-------|-------|-------|---------|-----|
