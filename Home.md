@@ -70,7 +70,7 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 - 早く帰宅できるようになった! 生活に潤いが出た! 肌荒れがよくなった!
 - トータルコストの削減に成功した! 業績が良くなった!
 
-といった皆様からの[奨励をお待ちしております](http://www.amazon.co.jp/registry/wishlist/1VCRY3G5E5Q1D)。
+といった皆様からの[元気玉や激励をお待ちしております](http://www.amazon.co.jp/registry/wishlist/1VCRY3G5E5Q1D) !
 
 (ε・◇・)ゞ みんなの元気をオラ達にも分けてくれ!
 
