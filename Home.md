@@ -49,15 +49,19 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 - [最新の機能](./Next-MobileWebApp-Functions)を存分に使えるようになります
 - Mobile Safari と Chrome にだけ集中できるため、フロントエンドの開発時間が最大で 30% ほど削減できるでしょう
 - Polyfill ライブラリを多用せずに済みます
+    - 生のAPIをそのまま使うことで、バージョン依存やブラックボックスを減らし、以前よりも見通しの良い開発ができます。
+
+といったメリットがあるでしょうし、
 
 運用段階では、
 - 運用段階で報告される不具合の多くは、Android Browser で発生しています。不具合対策に必要なコストと時間は最大で 50% ほど削減できるでしょう
 
-無駄な開発リソースをカットし、コアな部分に集中できる体制を整えましょう!
+といったメリットがあるでしょう。
+
+これまでの無駄なやり方を捨て、コアな部分に集中できる体制を整えましょう!
 
 ## We are waiting for your encouragement!
 
 開発が楽に、帰宅が早くなり、コスト削減に成功した皆様からの奨励をお待ちしております!!
 
 [uupaa の欲しいものリスト](http://www.amazon.co.jp/registry/wishlist/1VCRY3G5E5Q1D)
-
