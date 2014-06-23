@@ -66,10 +66,11 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 
 ## We are waiting for your encouragement!
 
-- 開発が楽しくなった! 開発速度が向上した!
-- 早く帰宅できるようになった! 生活に潤いが出た!
-- トータルコストの削減に成功した!
+- 開発速度が向上した! 開発が楽しくなってきた!
+- 早く帰宅できるようになった! 生活に潤いが出た! 肌荒れがよくなった!
+- トータルコストの削減に成功した! 業績が良くなった!
 
-といった皆様からの奨励を以下でお待ちしております!!
+といった皆様からの[奨励をお待ちしております](http://www.amazon.co.jp/registry/wishlist/1VCRY3G5E5Q1D)。
 
-[uupaa の欲しいものリスト](http://www.amazon.co.jp/registry/wishlist/1VCRY3G5E5Q1D)
+(ε・◇・)ゞ みんなの元気をオラにも分けてくれ!
+
