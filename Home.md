@@ -72,5 +72,5 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 
 といった皆様からの[奨励をお待ちしております](http://www.amazon.co.jp/registry/wishlist/1VCRY3G5E5Q1D)。
 
-(ε・◇・)ゞ みんなの元気をオラにも分けてくれ!
+(ε・◇・)ゞ みんなの元気をオラ達にも分けてくれ!
 
