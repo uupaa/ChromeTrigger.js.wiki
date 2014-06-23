@@ -61,8 +61,7 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 - Android 2.3 以下は切り捨てる
 
 これらを実施することで、  
-開発/運用サイクルをドラスティックに改善できる可能性が高まります!
-
+開発/運用サイクルをドラスティックに改善できる可能性が高まります。
 
 開発段階では、
 
@@ -82,7 +81,8 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 
 といったメリットがあるでしょう。
 
-これまでの無駄なやり方を捨て、コアな部分に集中できる体制を整えましょう!
+2014年ももう半分が終わりです。  
+これからは、これまでの無駄なやり方を捨て、コアな部分に集中できる体制を整えましょう!
 
 ## We are waiting for your encouragement!
 
