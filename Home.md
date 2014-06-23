@@ -42,7 +42,7 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 - Android Browser 対応は止める
 - Android 2.3 以下は切り捨てる
 
-ことで開発/運用リソースを最大化できます。
+ことで開発/運用リソースを有効活用できます!
 
 
 開発段階では、
