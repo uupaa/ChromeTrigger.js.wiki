@@ -1,3 +1,4 @@
 - [Slide](http://uupaa.github.io/Slide/slide/ChromeTrigger.js/index.html)
 - [API](./ChromeTrigger)
-- [Example](./Example]
+- [Example](./Example)
+- [Next MobileWebApp Functions](https://github.com/uupaa/ChromeTrigger.js/wiki/Next-MobileWebApp-Functions)
