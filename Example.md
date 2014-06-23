@@ -1,10 +1,10 @@
-ChromeTrigger.js は、本来 [Spec.js][], [Device.js][], [Browser.js][] を組み合わせて利用しますが、できるだけ多くの人に使ってもらえるように、ライブラリ単体利用も可能なように設計しています。
+ChromeTrigger.js は、ブラウザスペックを検出するライブラリ( [Spec.js][], [Device.js][], [Browser.js][] )と組み合わせて利用しますが、できるだけ多くの人に使ってもらえるように、ライブラリ単体でも利用可能なようになっています。
 
 ChromeTrigger.js を利用するには、
 
-1. `<body style="margin:0; padding:0;">` 相当のスタイルを指定し body の余白をゼロにしてください。
+1. `<body style="margin:0; padding:0;">` 相当のスタイルを指定します。body の余白をゼロにしてください。
 2. ダイアログを構成する HTML + CSS を `<script type="text/template" id="js-intent-dialog-template">...</script>` の形でページの HTML に埋め込んでください。
-3. 64 x 64 の透過pngアイコンファイル(chrome.png, browser.png)を用意し、画像のパスを `param = { icons: ["./chrome.png", "./browser.png"] }` のように指定してください。
+3. 64 x 64 の透過pngアイコンファイル(chrome.png, browser.png)を用意します。画像のパスを指定するには `param = { icons: ["./chrome.png", "./browser.png"] }` のようにします。
 
 ## 使用例
 
