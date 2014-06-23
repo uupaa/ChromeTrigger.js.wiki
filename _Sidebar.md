@@ -1,2 +1,3 @@
 - [Slide](http://uupaa.github.io/Slide/slide/ChromeTrigger.js/index.html)
-- Example
+- [API](./ChromeTrigger)
+- [Example](./Example]
