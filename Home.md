@@ -66,7 +66,8 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 開発段階では、
 
 - [最新の機能](./Next-MobileWebApp-Functions)を存分に使えるようになります
-- Mobile Safari と Chrome にだけ集中できるため、対応しなければならないブラウザの絶対数を削減できます
+- Mobile Safari と Chrome に開発リソースを集中できます
+    - 対応しなければならないブラウザの絶対数を削減できます
     - 社内におけるテスト用デバイスの取り合いや、テスト日程の調整といったサンク・コストが不要になります!
     - フロントエンドの開発時間を最大で 30% ほど削減できるでしょう!
 - Polyfill ライブラリを多用せずに済みます
