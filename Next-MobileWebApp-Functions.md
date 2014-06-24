@@ -70,6 +70,9 @@
 
 ## Android 4.4 Browser について
 
-Android 4.4 の Android Browser は、Android 4.3 までと構造が異なり、Chrome WebView をベースとした WebView App との事です。  
-Android 4.0〜4.3 までの Browser と Android 4.4 のそれでは、ベースとなるブラウザが異なります。
+Android 4.0〜4.3 までの Browser は Android WebKit と呼ばれるブラウザをベースとしていましたが、  
+Android 4.4 の Android Browser は、Chrome WebView をベースとした WebView Application に入れ替わっています。
+
+つまりベースとなるブラウザが異なります。
+
 
