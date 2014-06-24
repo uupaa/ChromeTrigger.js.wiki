@@ -1,3 +1,21 @@
+## ChromeTrigger.ready
+
+ChromeTrigger.ready(callback:Function):void は、window.onload イベントで callback() を呼び出します。
+
+画像の読み込みにより画面サイズが変化するページで、ChromeTrigger.open を使用するとダイアログが画面の中心に表示されないケースがありえます。  
+そのような場合は、window.onload イベントを補足し、画面サイズが安定してから ChromeTrigger.open を使用してください。
+
+```js
+function ChromeTrigger_ready(callback) { // @arg Function - callback():void
+    if (document.readyState === "complete") {
+        callback();
+    } else {
+        global.addEventListener("load", callback);
+    }
+}
+```
+
+
 ## ChromeTrigger.open
 
 ChromeTrigger.open(param:Object, callback:Function):void は、Chrome と Android Browser を選択する Intent Dialog を表示します。
@@ -40,9 +58,8 @@ function ChromeTrigger_open(param,      // @arg Object = null - { url, lang, del
     var delay    = "delay" in param ? param["delay"] : 2000;
     var icons    = param["icons"] || ["./chrome.png", "./browser.png"];
     var redirect = param["redirect"] || false;
-    var selectedIcon = -1; // -1 = default, 0 = Always, 1 = once
 
-    if ( _getOpenAlwaysSetting() ) {
+    if ( _getAlwaysSetting() ) {
         redirect = true;
     }
 
@@ -53,40 +70,41 @@ function ChromeTrigger_open(param,      // @arg Object = null - { url, lang, del
 
     var dialog = new IntentDialog(lang, _handleClickEvent);
 
-    dialog.setIcon(0, icons[0], { "en": "Chrome",  "ja": "Chrome"   }, "com.android.chrome");
-    dialog.setIcon(1, icons[1], { "en": "Browser", "ja": "ブラウザ" }, "");
+    dialog["setItem"](0, icons[0], { "en": "Chrome",  "ja": "Chrome"   }, "com.android.chrome");
+    dialog["setItem"](1, icons[1], { "en": "Browser", "ja": "ブラウザ" }, "");
 
     if (redirect) {
-        dialog.setCaption({
+        dialog["setCaption"]({
             "en": "Redirect to Google Chrome...",
             "ja": "Google Chrome で開きます..."
         }).open(true);
 
         setTimeout(function() {
-            dialog.close().jump(0, url);
+            dialog["close"]()["jump"](0, url);
         }, delay);
     } else {
-        dialog.open();
+        dialog["open"]();
     }
 
     function _handleClickEvent(event) {
         var id = event["id"];
 
         switch (id) {
-        case 0: dialog.enable(selectedIcon = id); break; // chrome icon clicked
-        case 1: dialog.enable(selectedIcon = id); break; // browser icon clicked
+        case 0: break; // chrome icon clicked
+        case 1: break; // browser icon clicked
         case 100: // always button clicked
         case 101: // once button clicked
             var always = id === 100;
+            var selectedIcon = dialog["selected"]();
 
             if (selectedIcon >= 0) {
-                dialog.close();
+                dialog["close"]();
 
                 if (selectedIcon === 0) {
                     if (always) { // always -> save settings
-                        _saveOpenAlwaysSetting();
+                        _saveAlwaysSetting();
                     }
-                    dialog.jump(0, url);
+                    dialog["jump"](0, url);
                 } else {
                     if (callback) {
                         callback(always); // browser selected callback
@@ -104,6 +122,6 @@ ChromeTrigger.resetAlwaysSetting():void は、Always 設定をクリアします
 
 ```js
 function ChromeTrigger_resetAlwaysSetting() {
-    delete global["localStorage"][LOCAL_STORAGE_KEY];
+    delete _storage[LOCAL_STORAGE_KEY];
 }
 ```
