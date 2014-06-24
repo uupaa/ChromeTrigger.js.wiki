@@ -34,7 +34,7 @@ param.redirect = true を指定することで、アイコン選択ダイアロ�
 | param.url = location.href | Chrome で開く URL を指定します |
 | param.lang = navigator.language | ダイアログで使用する言語を指定します。"en" または "ja" が指定できます |
 | param.delay = 2000 | リダイレクト画面の表示時間を指定します |
-| param.icons = ["./chrome.png", "./browser.png"] | アイコンの画像ファイルを指定します |
+| param.icons = <br />["./chrome.png", "./browser.png"] | アイコンの画像ファイルを指定します |
 | param.redirect = false | アイコン選択ダイアログを表示せず、直接 Chrome にリダイレクトします |
 
 ```js
