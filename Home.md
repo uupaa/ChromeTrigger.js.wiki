@@ -28,9 +28,9 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 実際の動きは、デモを参照してください
 
 - [DEMO](http://uupaa.github.io/Examples/demo/ChromeTrigger.js/test/index.html)
-    - こちらのデモは Android 4.0〜4.3 の端末で参照してください 
+    - こちらのデモはChromeTrigger.js 本来の機能を試せます。Android 4.0〜4.3 端末から参照してください。インテントが機能します  
 - [DEMO (デバッグ用)](http://uupaa.github.io/Examples/demo/ChromeTrigger.js/test/debug.html)
-    - こちらのデモは PC でも動作の一部を確認できます。また毎回 [Always の設定をリセットします](./ChromeTrigger#chrometriggerresetalwayssetting)
+    - こちらのデモは PC でもダイアログの動作を確認できるようにしたものです。インテントやリダイレクトは機能しません。また毎回 [Always の設定をリセットします](./ChromeTrigger#chrometriggerresetalwayssetting)
 
 ## これまでは
 
