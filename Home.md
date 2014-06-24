@@ -80,8 +80,7 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
     - 不具合対策に必要なコストと時間は最大で 50% ほど削減できるでしょう
 
 といったメリットがあるでしょう。
-
-2014年ももう半分が終わりです。  
+  
 これからは、これまでの無駄なやり方を捨て、コアな部分に集中できる体制を整えましょう!
 
 ## We are waiting for your encouragement!
