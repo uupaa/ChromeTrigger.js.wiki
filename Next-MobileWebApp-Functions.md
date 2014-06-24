@@ -1,6 +1,8 @@
 以下は、Mobile Safari (iOS 8) と Chrome for Android で利用可能な新機能をまとめたものです。
 
-[can i use 機能比較表](http://caniuse.com/#compare=ios_saf+7.0-7.1,ios_saf+8,android+4.2-4.3,android+4.4,and_chr+0)
+- 新規: 新規開発で利用可能な機能です。Android 4.4 Browser + Chrome + iOS 7 + iOS 8 で利用可能です 
+- Chrome: 最新の Chrome で利用可能な機能です
+- 2.3: Android 2.3 の Browser で利用可能な機能です
 
 | Function                    | 新規 | Chrome | iOS7  | iOS8  | 2.3   | 4.0-4.3 | 4.4 |
 |-----------------------------|------|--------|-------|-------|-------|---------|-----|
@@ -62,4 +64,6 @@
 
 
 Android 4.4 の Android Browser は、Android 4.3 までと構造が異なり、Chrome WebView をベースとした WebView App になります。
+
+[can i use 機能比較表](http://caniuse.com/#compare=ios_saf+7.0-7.1,ios_saf+8,android+4.2-4.3,android+4.4,and_chr+0) を参照してください。
 
