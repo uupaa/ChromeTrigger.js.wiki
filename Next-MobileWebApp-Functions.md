@@ -66,7 +66,7 @@
 - <a name="browser">Android 2.3 Browser で利用可能な機能</a>です
 
 
-上記の表は、[can i use 機能比較表](http://caniuse.com/#compare=ios_saf+7.0-7.1,ios_saf+8,android+4.2-4.3,android+4.4,and_chr+0) を元に作成しています。
+上記の表は、[can i use](http://caniuse.com/#compare=ios_saf+7.0-7.1,ios_saf+8,android+4.2-4.3,android+4.4,and_chr+0) を元に作成しています。
 
 ## Android 4.4 Browser について
 
