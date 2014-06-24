@@ -68,8 +68,8 @@
 
 上記の表は、[can i use 機能比較表](http://caniuse.com/#compare=ios_saf+7.0-7.1,ios_saf+8,android+4.2-4.3,android+4.4,and_chr+0) を元に作成しています。
 
-##
+## Android 4.4 Browser について
 
-
-Android 4.4 の Android Browser は、Android 4.3 までと構造が異なり、Chrome WebView をベースとした WebView App になります。
+Android 4.4 の Android Browser は、Android 4.3 までと構造が異なり、Chrome WebView をベースとした WebView App との事です。  
+Android 4.0〜4.3 までの Browser と Android 4.4 のそれでは、ベースとなるブラウザが異なります。
 
