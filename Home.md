@@ -46,9 +46,9 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 といった、いつ終わるともわからない後ろ向きの運用体制が求められていました。
 
 本来は新規開発に投入すべき開発リソースが、Android Browser の非互換性問題の解決に浪費されており、
-開発/運用コストがある一定のラインから下がらない状態が続いていました。
+開発/運用コストがある一定のラインから下がらないが、誰にもどうにもできない状態が暫く続いていました。
 
-残念ながら、Android Browser は Mobile Web Application の開発を減速させるだけの存在になっています。  
+残念ながら、Android Browser は Mobile Web Application の開発を減速させるだけの存在になっていました。  
 そう、かつての IE 6 のように。
 
 
