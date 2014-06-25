@@ -86,9 +86,7 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 
 といったメリットがあるでしょう。
 
-これまで、Android Browser に注がれていた無駄な時間は丸々カットできます。  
-どんなに素晴らしい事でしょうか!  
-これからは、これまでの無駄なやり方を捨て、コアな部分に集中できる体制を整えましょう!
+これからは、これまでの無駄なやり方を捨てて、コアな部分に集中できる体制を整えましょう!
 
 ## We are waiting for your encouragement!
 
