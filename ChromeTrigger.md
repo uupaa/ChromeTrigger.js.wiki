@@ -2,8 +2,8 @@
 
 ChromeTrigger.ready(callback:Function):void は、window.onload イベントで callback() を呼び出します。
 
-画像の読み込みにより画面サイズが変化するページで、ChromeTrigger.open を使用するとダイアログが画面の中心に表示されないケースがありえます。  
-そのような場合は、window.onload イベントを補足し、画面サイズが安定してから ChromeTrigger.open を使用してください。
+画面の幅や高さが変化している途中に ChromeTrigger.open を使用するとダイアログが画面の中心に表示されないケースがありえます。  
+そのような場合は、window.onload イベントを補足し、画面サイズが安定するまで待ってから ChromeTrigger.open を使用してください。
 
 ```js
 function ChromeTrigger_ready(callback) { // @arg Function - callback():void
@@ -34,7 +34,7 @@ param.redirect = true を指定することで、アイコン選択ダイアロ�
 | param.url = location.href | Chrome で開く URL を指定します |
 | param.lang = navigator.language | ダイアログで使用する言語を指定します。"en" または "ja" が指定できます |
 | param.delay = 2000 | リダイレクト画面の表示時間を指定します |
-| param.icons = <br />["./chrome.png", "./browser.png"] | アイコンの画像ファイルを指定します |
+| param.icons = <br />["./chrome.png", "./browser.png"] | アイコンの画像ファイルを指定します。<br />DataURI も指定できます |
 | param.redirect = false | アイコン選択ダイアログを表示せず、直接 Chrome にリダイレクトします |
 
 ```js
