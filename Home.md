@@ -1,6 +1,7 @@
 ## We will say Goodbye Android Browser!
 
-ChromeTrigger.js は、Android Browser で開いているページを Chrome Browser で開き直すソリューションを提供します。  
+ChromeTrigger.js は、Android Browser で開いているページを Chrome Browser で開き直すソリューションを提供し、
+Android Browser にフォーカスしている現在の Mobile Web Application や Web Game の開発/運用水準を、デスクトップブラウザと同等の水準に一気に引き上げます！
 
 ![](http://gyazo.com/488a27d994207bd1fb2ea956fa4bd371.png)
 
