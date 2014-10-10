@@ -89,6 +89,7 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 
 これからは、これまでの無駄なやり方を捨てて、コアな部分に集中できる体制を整えましょう!
 
+<!--
 ## We are waiting for your encouragement!
 
 - 開発速度が向上した! 開発が楽しくなってきた!
@@ -98,3 +99,7 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 といった皆様からの[元気玉や激励をお待ちしております](http://www.amazon.co.jp/registry/wishlist/1VCRY3G5E5Q1D) !
 
 (ε・◇・)ゞ みんなの元気をオラ達にも分けてくれ!
+
+
+
+-->
