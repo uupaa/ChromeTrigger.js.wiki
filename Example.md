@@ -1,5 +1,3 @@
-ChromeTrigger.js は、ブラウザスペックを検出するライブラリ( [Spec.js][], [Device.js][], [Browser.js][] )と組み合わせて利用しますが、ライブラリ単体でも利用できます。
-
 ChromeTrigger.js を利用するには、
 
 1. `<body style="margin:0; padding:0;">` 相当のスタイルを指定します。body の余白をゼロにしてください。
@@ -138,55 +136,40 @@ ChromeTrigger.js を利用するには、
 </script>
 
 <script>
-function isGoodByeAndroidBrowser() { // @ret Boolean
-                                     // @see https://github.com/uupaa/Browser.js/wiki/isGoodByeAndroidBrowser
-    var ua = navigator.userAgent;
-
-    if ( /Android/.test(ua) ) {
-        var ver = parseFloat(ua.split("Android")[1].split(";")[0]) || 0.0;
-
-        if (ver >= 4.0 && ver < 4.4) {
-            if ( /Chrome/.test(ua) && /Version/.test(ua) ) {
-                return true;
-            } else if ( !/Silk|Firefox/.test(ua) ) {
+function isAOSPBrowser() {
+    if (/Android/.test(navigator.userAgent)) {
+        var version = parseFloat(navigator.userAgent.split("Android")[1].split(";")[0]) || 0.0;
+        if (version >= 4.0 && version < 4.4) {
+            if (typeof requestAnimationFrame === "undefined" &&
+                typeof Worker === "undefined") {
                 return true;
             }
         }
     }
     return false;
 }
-</script>
 
-<script>
-//var spec = Browser( Device( Spec() ) );
-//var goodbye = Browser.isGoodByeAndroidBrowser(spec);
+var goodbye = false;
 
-var debug = true;
-var goodbye = isGoodByeAndroidBrowser();
-
-if (debug) {
+if ( isAOSPBrowser() ) {
     goodbye = true;
+} else {
+    goodbye = confirm("This is not a AOSP(Android) browser. Do you want to simulate that?");
 }
+
 if (goodbye) {
-  //var param = { url: location.href };
+  //var param = { url: location.href }; // Reopen this page in Chrome Browser.
     var param = { url: "http://caniuse.com/#compare=ios_saf+7.0-7.1,ios_saf+8,android+4.2-4.3,android+4.4,and_chr+0" };
 
-    if (debug) {
+    if ( confirm("Reset always open setting?") ) {
         ChromeTrigger.resetAlwaysSetting();
     }
-    ChromeTrigger.open(param, function(always) {
-        alert("Selected Android browser. " + (always ? "always" : "once"));
+    ChromeTrigger.ready(function() {
+        ChromeTrigger.open(param, function(always) {
+            alert("You are selected AOSP(Android) browser. " + (always ? "open always" : "open once"));
+        });
     });
 }
 </script>
 </body></html>
 ```
-
-[SpecObject]: https://github.com/uupaa/Spec.js/wiki/Spec#wiki-specobject
-[Spec.js]:  https://github.com/uupaa/Spec.js/wiki/Spec
-[Device.js]:  https://github.com/uupaa/Device.js/wiki/Device
-[Browser.js]: https://github.com/uupaa/Browser.js/wiki/Browser
-
-[Spec]:  https://github.com/uupaa/Spec.js/wiki/Spec#spec
-[Device]:  https://github.com/uupaa/Device.js/wiki/Device
-[Browser]: https://github.com/uupaa/Browser.js/wiki/Browser
