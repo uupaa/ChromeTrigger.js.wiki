@@ -1,7 +1,7 @@
 以下は、Mobile Safari (iOS 8) と Chrome for Android で利用可能な新機能をまとめたものです。
 
 
-- 新規開発から - 2015年の新規開発から利用可能となる機能です。
+- 新規 - 2015年以降の新規開発案件から利用可能となる機能です。
     - Android 4.4 Browser + Chrome + iOS 7 + iOS 8 で利用が可能です
 - Chrome - 最新の Chrome で既に利用可能な機能です
 - AOSP - AOSP(Android) Browser 2.3 で利用可能な機能です
