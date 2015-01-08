@@ -1,7 +1,7 @@
 以下は、Mobile Safari (iOS 8) と Chrome for Android で利用可能な新機能をまとめたものです。
 
 
-- 新規 - 2015年以降の新規開発案件から利用可能となる機能です。
+- New - 2015年以降の新規開発案件から利用可能となる機能です。
     - Android 4.4 Browser + Chrome + iOS 7 + iOS 8 で利用が可能です
 - Chrome - 最新の Chrome で既に利用可能な機能です
 - 2.3 - AOSP(Android) Browser 2.3 で利用可能な機能です
@@ -9,7 +9,7 @@
 - 4.4 - Android 4.4 以降に搭載されている Chromium WebView をベースとしたブラウザです。中身はほぼ Chrome です
 
 
-| Function                    | 新規 | Chrome | iOS7  | iOS8  | 2.3 | 4.0-4.3 | 4.4 |
+| Function                    | New | Chrome | iOS7  | iOS8  | 2.3 | 4.0-4.3 | 4.4 |
 |-----------------------------|------|--------|-------|-------|-------|---------|-----|
 | XHR Lv2                     | ○   | ○     | ○    | ○    |       | ○      | ○  |
 | ES5 Strict Mode             | ○   | ○     | ○    | ○    |       | ○      | ○  |
