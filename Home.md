@@ -70,7 +70,7 @@ ChromeTrigger.js は、Mobile Web Application(WebGame) のページに埋め込�
 
 開発段階では、
 
-- [最新の機能](./Next-MobileWebApp-Functions)を存分に使えるようになります
+- [最新の機能](./NextVision)を存分に使えるようになります
 - Mobile Safari と Chrome に開発リソースを集中できます
     - 対応しなければならないブラウザの絶対数を削減できます
     - 社内におけるテスト用デバイスの取り合いや、テスト日程の調整といったサンク・コストが不要になります
