@@ -4,9 +4,10 @@
 - 新規 - 2015年以降の新規開発案件から利用可能となる機能です。
     - Android 4.4 Browser + Chrome + iOS 7 + iOS 8 で利用が可能です
 - Chrome - 最新の Chrome で既に利用可能な機能です
+- CWV - Android 4.4 以降に搭載されている Chromium WebView をベースとしたブラウザです。中身はほぼ Chrome です
 - AOSP - AOSP(Android) Browser 2.3 で利用可能な機能です
 
-| Function                    | 新規開発から | [Chrome](#chrome) | iOS7  | iOS8  | [2.3](#browser) | 4.0-4.3 | 4.4 |
+| Function                    | 新規開発から | Chrome | iOS7  | iOS8  | AOSP 2.3 | AOSP 4.0-4.3 | Chromium WebView 4.4 |
 |-----------------------------|------|--------|-------|-------|-------|---------|-----|
 | XHR Lv2                     | ○   | ○     | ○    | ○    |       | ○      | ○  |
 | ES5 Strict Mode             | ○   | ○     | ○    | ○    |       | ○      | ○  |
