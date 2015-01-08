@@ -1,6 +1,9 @@
 以下は、Mobile Safari (iOS 8) と Chrome for Android で利用可能な新機能をまとめたものです。
 
 
+- New - 新規開発で利用可能な機能です。Android 4.4 Browser + Chrome + iOS 7 + iOS 8 で利用可能です
+- Chrome - 最新の Chrome で利用可能な機能です
+- AOSP - AOSP(Android) Browser 2.3 で利用可能な機能です
 
 | Function                    | [新規](#new) | [Chrome](#chrome) | iOS7  | iOS8  | [2.3](#browser) | 4.0-4.3 | 4.4 |
 |-----------------------------|------|--------|-------|-------|-------|---------|-----|
@@ -61,9 +64,6 @@
 | Shared Web Workers          | △   | ○     |       | ○    |       |         |     |
 
 
-- <a name="new">新規開発で利用可能な機能</a>です。Android 4.4 Browser + Chrome + iOS 7 + iOS 8 で利用可能です 
-- <a name="chrome">最新の Chrome で利用可能な機能</a>です
-- <a name="browser">Android 2.3 Browser で利用可能な機能</a>です
 
 
 上記の表は、[can i use](http://caniuse.com/#compare=ios_saf+7.0-7.1,ios_saf+8,android+4.2-4.3,android+4.4,and_chr+0) を元に作成しています。
@@ -74,5 +74,6 @@ Android 4.0〜4.3 までの Browser は Android WebKit と呼ばれるブラウ�
 Android 4.4 の Android Browser は、Chrome WebView をベースとした WebView Application に入れ替わっています。
 
 つまりベースとなるブラウザが異なります。
+
 
 
