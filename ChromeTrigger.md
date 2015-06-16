@@ -1,3 +1,9 @@
+# API
+
+ChromeTrigger オブジェクトは WebModule 名前空間に配置されています。  
+利用時は `window.WebModule.ChromeTrigger.xxx` と記述してください。
+
+
 ## ChromeTrigger.ready
 
 ChromeTrigger.ready(callback:Function):void は、window.onload イベントで callback() を呼び出します。
