@@ -1,7 +1,5 @@
 ## Namespace
 
-## Namespace
-
 ChromeTrigger オブジェクトは、WebModule 名前空間以下に配置(`WebModule.ChromeTrigger`)されています。  
 
 ChromeTrigger.js を読み込む前に [`WebModule.publish = true;`](https://github.com/uupaa/WebModule/wiki/WebModule.js) を行うと、
