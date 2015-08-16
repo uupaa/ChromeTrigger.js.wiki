@@ -1,6 +1,6 @@
-[Home](./Home)
+[Spec](./Home)
 
 - [Overview (slide)](http://uupaa.github.io/Slide/slide/ChromeTrigger.js/index.html)
-- [API](./ChromeTrigger)
+- [API Spec](./ChromeTrigger)
 - [Example](./Example)
 - [Next Vison](./NextVision)
