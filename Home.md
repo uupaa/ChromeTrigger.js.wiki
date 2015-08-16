@@ -3,7 +3,7 @@
 ChromeTrigger.js は、Android Browser(AOSP Stock browser) で開いているページを Chrome for Android や ユーザの独自 App で開き直すソリューションを提供します。
 
 
-ChromeTrigger.js を活用すると、Android Browser では動作しないサービスを Chrome や App で開き直す事が可能になり、WebApp, WebGame の開発/メンテコストを大幅に引き下げる事が可能になります。
+ChromeTrigger.js を活用すると、Android Browser では動作しないページを Chrome や App で開き直す事が可能になり、WebApp, WebGame のユーザ体験ならびに、開発/メンテナンスに関わるコストを大幅に引き下げられます。
 
 
 ![](https://gyazo.com/f2a47bac0e70c499d3718f72ea4a8fee.png)
