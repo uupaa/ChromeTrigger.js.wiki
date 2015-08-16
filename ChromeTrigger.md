@@ -1,3 +1,4 @@
+
 ## Namespace
 
 ChromeTrigger exists into the WebModule namespace.
@@ -12,41 +13,41 @@ see: [publish to global](https://github.com/uupaa/WebModule/wiki/WebModule.js#pu
 
 ## new ChromeTrigger
 
-new ChromeTrigger(**appName1**:AppNameString = "AOSP",
-                  **appName2**:AppNameString = "CHROME",
+new ChromeTrigger(**useApp**:Boolean = false,
+                  **assets**:AssetsDirString = "../assets",
                   **lang**:LangString = "en",
-                  **assets**:AssetsDirString = "./",
                   **redirectURL**:URLString = location.href,
-                  **id**:IDString = location.hostname) は 新しいインスタンスを生成し返します。
+                  **serviceName**:String = location.hostname) は 新しいインスタンスを生成し返します。
 
-- **appName1** と **appName2** には、"AOSP", "CHROME", "APP" のいずれかを指定可能です
+- useApp が false なら、AOSP Stock browser と Chrome を選択するモードになります。true なら Chrome と App を選択するモードになります
+    - 独自の App アイコンを使用する場合は、64 x 64 の透過png を assets/app.png に上書きしてください
 
-| appName    |              |
-|------------|--------------|
-| "AOSP"     | AOSP Stock browser を選択可能にします |
-| "CHROME"   | Chrome browser を選択可能にします |
-| "APP"      | ユーザ独自のApp(Google Play に登録済みのApp)を選択可能にします |
+    ```js
+    var useApp = true;
+    new ChromeTrigger(useApp).open(); // Chrome と App を選択するダイアログを表示します
+    ```
+    - ![](https://gyazo.com/2d120b5aecdf14812f7aff0df4c1715e.png)
 
-```js
-new ChromeTrigger("CHROME", "APP").open(); // Chrome と ユーザApp を選択するダイアログを表示します
-```
 
-```js
-new ChromeTrigger("AOSP", "CHROME").open(function() { // AOSP と Chrome を選択するダイアログを表示します
-    // AOSP Selected
-});
-```
+    ```js
+    var useApp = false;
+    new ChromeTrigger(useApp).open(function() { // AOSP と Chrome を選択するダイアログを表示します
+        // AOSP Selected
+    });
+    ```
+    - ![](https://gyazo.com/524c42c2d1633d0851270c2337c4006d.png)
 
+- assets にはアセットディレクトリへのパスを指定します
 - lang には言語を指定します
-- assets にはアセットディレクトリを指定します
-- redirectURL には Chrome や App を指定した際に飛ぶリダイレクト先のURLを指定します。
+- redirectURL には Chrome や App を指定した際のリダイレクトURLを指定します。
 
 ```js
 var ua = new UserAgent();
-var assetsDir = "/assets";
+var useApp = true;
+var assetsDir = "../assets";
 
 if (ua.AOSP) {
-    var trigger = new ChromeTrigger("CHROME", "APP", ua.LANGUAGE, assetsDir);
+    var trigger = new ChromeTrigger(useApp, ua.LANGUAGE, assetsDir);
 
     trigger.open();
 } else {
@@ -70,3 +71,4 @@ Chrome または App を選択し Always でクリックした場合は、次回
 ## ChromeTrigger.prototype.reset
 
 ChromeTrigger#reset():void は、Always 設定をクリアします。
+
