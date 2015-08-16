@@ -6,20 +6,21 @@ ChromeTrigger.js は、Android Browser(AOSP Stock browser) で開いているペ
 ChromeTrigger.js を活用すると、Android Browser では動作しないページを Chrome や App で開き直す事が可能になり、WebApp, WebGame のユーザ体験ならびに、開発/メンテナンスに関わるコストを大幅に引き下げられます。
 
 
-![](https://gyazo.com/f2a47bac0e70c499d3718f72ea4a8fee.png)
-![](https://gyazo.com/f2549b645a83f0781797dd6dd8e3b56b.png)
-
-
 ## Overview
 
 ChromeTrigger.js は、WebApp や WebGame のブートシーケンスに埋め込んで使用するタイプの JavaScript ライブラリです。
 
 1. ChromeTrigger.js を組み込んだページを Android Browser で開くと、Android OS の Intent 画面によく似たダイアログを表示します
-2. ユーザが Chrome や App を選択し、`常時(Always)` または `1回のみ(Once)` を選択すると、指定された URL を Chrome か App で開き直します
+  - ![](https://gyazo.com/f2a47bac0e70c499d3718f72ea4a8fee.png)
+  - ![](https://gyazo.com/f2549b645a83f0781797dd6dd8e3b56b.png)
+
+2. ユーザが Chrome や App を選択し、`常時(Always)` または `1回のみ(Just once)` を選択すると、指定された URL を Chrome か App で開き直します
     - Chrome が未インストールなら Google Play の Chrome ダウンロード画面を表示します
     - Chrome が無効化されている場合は Chrome を有効化する画面を表示します
         - Google Play 上で `有効にする` → `開く` を選択すると URL を Chrome で開きます
+
 3. Chrome や App を選択し `常時(Always)` を選択した場合は、次回から自動的に Chrome または App にリダイレクトします
+
 4. Android Browser を選択した場合は、リダイレクトせずにダイアログを閉じます
 
 画面遷移の途中で ブラウザバック(Backボタンの押下)が行われても問題ありません。適切に動作します。
