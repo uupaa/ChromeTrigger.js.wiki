@@ -61,12 +61,12 @@ function _bootStrap() {
 
 ## ChromeTrigger.prototype.open
 
-ChromeTrigger#open(**callback**:Function = null):void は、Chrome と Android Browser を選択する Intent Dialog を表示します。
+ChromeTrigger#open(**callback**:Function = null):void は Intent Dialog を表示します。
 
-ユーザが AOSP, Chrome, App のいずれかのアイコンを選択し、Always または Once をクリックすると redirectURL で指定された URL にリダイレクトリします(**callback**は呼ばれません)。  
-Chrome または App を選択し Always でクリックした場合は、次回から Intent Dialog をスキップして、直接リダイレクト画面を表示します。
+- ユーザが Chrome, App を選択し、Always または Once をクリックすると redirectURL で指定された URL にリダイレクトします。この場合 **callback**は呼ばれません
+    - Always をクリックした場合は、次回から Intent Dialog をスキップして、直接リダイレクト画面を表示します
+- ユーザが AOSP を選択し、Always または Once をクリックするとリダイレクトはせず **callback** を呼びます
 
-ユーザが AOSP アイコンを選択し、 Always または Once をクリックした場合は、ダイアログを閉じ **callback**(always:Boolean) をコールバックします。Always ボタンをクリックした場合は always が true になります。
 
 ## ChromeTrigger.prototype.reset
 
