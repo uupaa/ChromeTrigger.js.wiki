@@ -27,6 +27,7 @@ ChromeTrigger.js は、WebApp や WebGame のブートシーケンスに埋め�
 
 ![](http://gyazo.com/594e758ac8b3f2315da1b9c75d4a7891.png)
 
+
 ## ChromeTrigger.js 前の世界
 
 一度デバイスが発売されたら、ほぼ更新されることのない Android Browser の存在は、コンテンツの企画/作成段階において、
@@ -78,4 +79,3 @@ ChromeTrigger.js は、WebApp や WebGame のブートシーケンスに埋め�
 ## ChromeTrigger.js を導入すると
 
 サービスのコア部分に集中し、開発を精力的に進められます。
-
