@@ -26,7 +26,8 @@ new ChromeTrigger(**useApp**:Boolean = false,
     var useApp = true;
     new ChromeTrigger(useApp).open(); // Chrome と App を選択するダイアログを表示します
     ```
-    - ![](https://gyazo.com/2d120b5aecdf14812f7aff0df4c1715e.png)
+    - ![](https://gyazo.com/f2a47bac0e70c499d3718f72ea4a8fee.png)
+
 
 
     ```js
@@ -35,7 +36,7 @@ new ChromeTrigger(**useApp**:Boolean = false,
         // AOSP Selected
     });
     ```
-    - ![](https://gyazo.com/524c42c2d1633d0851270c2337c4006d.png)
+    - ![](https://gyazo.com/f2549b645a83f0781797dd6dd8e3b56b.png)
 
 - assets にはアセットディレクトリへのパスを指定します
 - lang には言語を指定します
@@ -71,4 +72,5 @@ ChromeTrigger#open(**callback**:Function = null):void は Intent Dialog を表�
 ## ChromeTrigger.prototype.reset
 
 ChromeTrigger#reset():void は、Always 設定をクリアします。
+
 
