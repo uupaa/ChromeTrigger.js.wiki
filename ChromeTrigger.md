@@ -39,8 +39,8 @@ new ChromeTrigger(**useApp**:Boolean = false,
     - ![](https://gyazo.com/f2549b645a83f0781797dd6dd8e3b56b.png)
 
 - assets にはアセットディレクトリへのパスを指定します
-- lang には言語を指定します
-- redirectURL には Chrome や App を指定した際のリダイレクトURLを指定します。
+- lang には言語を指定します。"en" や "ja" などの文字列を指定します
+- redirectURL には Chrome や App を指定した際のリダイレクトURLを指定します
 
 ```js
 var ua = new UserAgent();
