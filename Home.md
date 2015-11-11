@@ -11,7 +11,12 @@ ChromeTrigger.js を活用すると、Android Browser では動作しないペ�
 
 - [Mirrativ](https://www.mirrativ.com/player/)
 - 某ソーシャルゲームの某期間限定イベント x 3
-- など
+- などなど
+
+以下のサービスでも活用される予定です。
+
+- 某新規サービス(世界展開を前提としたサービス)
+
 
 ## Overview
 
